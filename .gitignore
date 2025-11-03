@@ -1,0 +1,16 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter/
+ios/Pods/
+android/.gradle/
+android/build/
+*.iml
+*.lock
+*.log
+*.tmp
+*.swp
+*.class
